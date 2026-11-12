@@ -1,0 +1,4 @@
+Statistic,Moghaddam [33] θ(°),Moghaddam [33] L (pixel),Traditional Radon [25] θ(°),Traditional Radon [25] L (pixel),RBFNN [5] θ(°),RBFNN [5] L (pixel),Wang [12] θ(°),Wang [12] L (pixel),Our method θ(°),Our method L (pixel)
+Min.absolute error,0,0,0,0,0,0,0,0,0,0
+Max.absolute error,2.01,2.21,0.99,1.26,0.89,1.03,0.26,0.32,0.22,0.28
+Mean.absolute error,0.63,1.17,0.60,0.97,0.58,0.89,0.12,0.18,0.11,0.14
